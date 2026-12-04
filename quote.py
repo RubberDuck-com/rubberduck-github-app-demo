@@ -28,7 +28,8 @@ def order_total_cents(subtotal_cents: int, method: str) -> int:
 
 
 def rush_total_cents(subtotal_cents: int) -> int:
-    return order_total_cents(subtotal_cents, "express") + RUSH_PROCESSING_CENTS
+    express_total = order_total_cents(subtotal_cents, "express")
+    return express_total
 
 
 class QuoteTests(unittest.TestCase):

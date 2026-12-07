@@ -1,6 +1,6 @@
 """Checkout uses the same delivery pricing as the quote calculator."""
 
-import delivery_quote as quote
+import quote
 
 
 def receipt_total_cents(subtotal_cents: int, method: str, *, rush: bool = False) -> int:
